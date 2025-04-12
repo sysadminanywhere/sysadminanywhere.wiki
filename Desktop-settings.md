@@ -1,0 +1,1 @@
+### Settings for desktop application
