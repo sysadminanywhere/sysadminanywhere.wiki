@@ -1,0 +1,1 @@
+Active Directory server is unreachable or configuration is invalid.
