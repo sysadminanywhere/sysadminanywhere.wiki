@@ -2,6 +2,8 @@
 
 C:\Users\%username%\AppData\Local\Programs\sysadminanywhere\resources\config.properties
 
+**Default settings:**
+```
 # H2
 spring.datasource.url=jdbc:h2:~/sysadminanywhere-db
 spring.datasource.driverClassName=org.h2.Driver
@@ -28,3 +30,4 @@ spring.mail.properties.mail.smtp.auth=true
 spring.mail.properties.mail.smtp.starttls.enable=true
 spring.mail.properties.mail.smtp.starttls.required=true
 spring.mail.properties.mail.smtp.ssl.enable=true
+```
