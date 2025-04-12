@@ -1,6 +1,6 @@
 ### Settings for Docker
 
-**[Docker compose file examle](docker/docker-compose.yml)**
+**[Docker compose file examle](https://github.com/sysadminanywhere/sysadminanywhere/blob/main/docker/docker-compose.yml)**
 
 **Sysadmin Anywhere environment variables:**
 ```
