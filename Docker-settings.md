@@ -1,3 +1,5 @@
+### Settings for Docker
+
 **[Docker compose file examle](docker/docker-compose.yml)**
 
 **Sysadmin Anywhere environment variables:**
